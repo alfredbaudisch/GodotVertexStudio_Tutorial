@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cvvlojtu2tigi"]
+
+[ext_resource type="PackedScene" uid="uid://p2tu7aow08op" path="res://Models/Archway.glb" id="1_d5e8f"]
+
+[node name="Archway" unique_id=1699694629 instance=ExtResource("1_d5e8f")]

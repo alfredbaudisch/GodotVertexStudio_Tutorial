@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bayw1y3k767xh"]
+
+[ext_resource type="Texture2D" uid="uid://bce37tq2fn8sv" path="res://Models/Textures/Archway_Rock028_Color.jpg" id="1_1v3g7"]
+
+[resource]
+resource_name = "M_CliffRock"
+cull_mode = 2
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_1v3g7")
+metadata/_gltf_primary_texture_coord = 0
