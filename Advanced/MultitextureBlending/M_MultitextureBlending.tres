@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dy1o5xr4iuonr"]
+
+[ext_resource type="Shader" uid="uid://bihcvpb4l0pvn" path="res://Advanced/MultitextureBlending/S_MultitextureBlending.tres" id="1_tbhws"]
+[ext_resource type="Texture2D" uid="uid://cu2kk0hwq7tgo" path="res://Models/Textures/Archway_brown_mud_leaves_01_color.jpg" id="2_csurm"]
+[ext_resource type="Texture2D" uid="uid://bhxw8jtbs8iyx" path="res://Models/Textures/Archway_Bricks043_Color.jpg" id="3_stkw8"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_tbhws")
+shader_parameter/Tex1 = ExtResource("2_csurm")
+shader_parameter/Tex0 = ExtResource("3_stkw8")
