@@ -131,12 +131,12 @@ fog_depth_end = 50.0
 
 [node name="Scenario" parent="." unique_id=436882047 instance=ExtResource("2_831u4")]
 
-[node name="Archway" parent="Scenario" index="0" unique_id=1720473901]
+[node name="Archway" parent="Scenario" index="0" unique_id=612639665]
 mesh = SubResource("ArrayMesh_kj1y5")
 metadata/vs_snapshot_last = "res://Variations/arch-greenish.tres"
 metadata/vs_snapshot_history = PackedStringArray("res://Variations/arch-greenish.tres", "res://Variations/arch-pinkish.tres", "res://Variations/arch-bloodish.tres")
 
-[node name="Ground" parent="Scenario" index="1" unique_id=1962886986]
+[node name="Ground" parent="Scenario" index="1" unique_id=37570960]
 mesh = SubResource("ArrayMesh_jsler")
 metadata/vs_orig_overrides = [null]
 
